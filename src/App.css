@@ -1,0 +1,142 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+
+  background: linear-gradient(135deg, #020617, #0f172a);
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+.container {
+  width: 720px;
+  max-width: 95%;
+  margin: 50px auto;
+  text-align: center;
+  background: rgba(30, 41, 59, 0.6);
+  padding: 25px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 25px rgba(0,0,0,0.4);
+}
+
+.heading {
+  background: #f5e6d3;
+  color: #000000;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.counter {
+  margin-top: 10px;
+  color: #cbd5f5;
+}
+
+.form {
+  margin: 20px 0;
+}
+
+input {
+  padding: 10px;
+  width: 65%;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+button {
+  padding: 8px 14px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #22c55e;
+  color: #ffffff;
+  font-weight: bold;
+  transition: 0.25s;
+}
+
+button:hover {
+  transform: scale(1.07);
+}
+
+.filters {
+  margin: 15px 0;
+}
+
+.filters button {
+  background: #334155;
+  margin: 0 5px;
+}
+
+.filters .active {
+  background: #22c55e;
+  box-shadow: 0 0 10px #22c55e;
+}
+
+.table-head {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  margin-top: 20px;
+  font-weight: bold;
+  color: #cbd5f5;
+}
+
+.todo-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  align-items: center;
+  background: #1e293b;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 12px;
+  transition: 0.3s;
+}
+
+.todo-row:hover {
+  transform: translateY(-2px);
+  background: #263449;
+}
+
+.done {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.form button {
+  background: #22c55e;
+  color: white;
+}
+
+.todo-row button:first-of-type {
+  background: #e5e7eb;
+  color: black;
+}
+
+.todo-row button:last-child {
+  background: #ef4444;
+}
+
+.todo-row button:last-child:hover {
+  background: #dc2626;
+}
+/* CENTER TODO LIST */
+.list {
+  width: 90%;
+  margin: 0 auto;
+}
+
+/* CENTER TABLE HEAD */
+.table-head {
+  width: 100%;
+  text-align: center;
+}
+
+/* TODO ROW FIX */
+.todo-row {
+  width: 100%;
+  margin: 12px auto;
+}
